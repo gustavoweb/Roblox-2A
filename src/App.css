@@ -1,0 +1,34 @@
+main{
+  width: 100%;
+  height: 100vh;
+  background: #666 url('./assets/fundo.jpeg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-blend-mode: multiply;
+}
+main img{
+  width: 90%;
+  height: auto;
+  margin-left: 5%;
+  margin-top: 8vh;  
+}
+main h2{
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-align: center;
+  color: #fff;
+  margin-top: 1vh;
+}
+input{
+  width: 85%;
+  height: 6vh;
+  margin-left: 7.5%;
+  margin-top: 5vh;
+  border:1px solid #ffffff80;
+  outline: none;
+  border-radius: 10px;
+  text-indent: 4%;
+  background: #ffffff75;
+}
